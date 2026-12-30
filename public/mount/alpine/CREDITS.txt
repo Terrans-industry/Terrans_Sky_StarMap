@@ -1,0 +1,15 @@
+Alpine observing field
+
+Elevation data
+United States 3DEP (formerly NED) and global GMTED2010 and SRTM terrain data courtesy of the U.S. Geological Survey.
+Mapzen Terrain Tiles, Skadi N43W111, hosted on AWS
+https://s3.amazonaws.com/elevation-tiles-prod/skadi/N43/N43W111.hgt.gz
+https://github.com/tilezen/joerd/blob/master/docs/attribution.md
+The mesh is sampled from the Teton Range, rotated for composition and shaded
+for a fictional observing field. It is not a surveyed horizon for navigation.
+
+Materials from Poly Haven, CC0
+https://polyhaven.com/license
+https://polyhaven.com/a/grass_path_2
+https://polyhaven.com/a/rock_face
+https://polyhaven.com/a/rocky_terrain_02
